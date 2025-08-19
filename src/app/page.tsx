@@ -95,7 +95,7 @@ const sidebarItems = [
   { icon: Archive, label: 'Library', active: false }
 ];
 
-const projects = [
+const initialProjects = [
   { name: 'Coastal Seven', checked: false },
   { name: 'SnapPod AI', checked: true },
   { name: 'Agentosaur', checked: false },
@@ -104,7 +104,7 @@ const projects = [
   { name: 'QA Garden', checked: false }
 ];
 
-const categories = [
+const initialCategories = [
   { name: 'Presentation Templates', checked: false },
   { name: 'Images & Media', checked: false },
   { name: 'Icons', checked: false },
