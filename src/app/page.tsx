@@ -121,6 +121,8 @@ const fileTypes = [
 
 export default function AssetLibrary() {
   const [searchQuery, setSearchQuery] = useState('');
+  const [projects, setProjects] = useState(initialProjects);
+  const [categories, setCategories] = useState(initialCategories);
   const [expandedSections, setExpandedSections] = useState({
     projects: true,
     categories: true,
