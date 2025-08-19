@@ -52,6 +52,10 @@ const config: Config = {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
         },
+        teal: {
+          primary: 'hsl(var(--teal-primary))',
+          secondary: 'hsl(var(--teal-secondary))',
+        },
       },
       borderRadius: {
         lg: 'var(--radius)',
