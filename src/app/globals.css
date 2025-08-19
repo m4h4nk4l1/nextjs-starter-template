@@ -56,6 +56,12 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+    /* Asset Library Custom Colors */
+    --teal-primary: 177 84% 44%;
+    --teal-secondary: 171 95% 48%;
+    --dark-bg: 0 0% 5%;
+    --dark-card: 0 0% 11%;
+    --dark-border: 0 0% 30%;
   }
 }
 
