@@ -275,7 +275,19 @@ export default function AssetLibrary() {
                 <div className="space-y-4">
                   {categories.map((category, index) => (
                     <label key={index} className="flex items-center gap-3 cursor-pointer">
-                      <div className="w-6 h-6 rounded border-2 border-white" />
+                      <div className="relative">
+                        <input
+                          type="checkbox"
+                          checked={category.checked}
+                          onChange={() => toggleCategory(index)}
+                          className="sr-only"
+                        />
+                        <div className={`w-6 h-6 rounded border-2 border-white flex items-center justify-center ${
+                          category.checked ? 'bg-gradient-to-r from-[#16BAAD] to-[#12E0C5]' : ''
+                        }`}>
+                          {category.checked && <CheckCircle className="w-4 h-4 text-white" />}
+                        </div>
+                      </div>
                       <span className="text-white">{category.name}</span>
                     </label>
                   ))}
