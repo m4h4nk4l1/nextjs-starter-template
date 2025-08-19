@@ -139,6 +139,18 @@ export default function AssetLibrary() {
     }));
   };
 
+  const toggleProject = (index: number) => {
+    setProjects(prev => prev.map((project, i) =>
+      i === index ? { ...project, checked: !project.checked } : project
+    ));
+  };
+
+  const toggleCategory = (index: number) => {
+    setCategories(prev => prev.map((category, i) =>
+      i === index ? { ...category, checked: !category.checked } : category
+    ));
+  };
+
   const filteredAssets = mockAssets.filter(asset =>
     asset.title.toLowerCase().includes(searchQuery.toLowerCase())
   );
