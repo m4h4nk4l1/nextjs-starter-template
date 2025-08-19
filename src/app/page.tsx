@@ -242,6 +242,7 @@ export default function AssetLibrary() {
                         <input
                           type="checkbox"
                           checked={project.checked}
+                          onChange={() => toggleProject(index)}
                           className="sr-only"
                         />
                         <div className={`w-6 h-6 rounded border-2 border-white flex items-center justify-center ${
